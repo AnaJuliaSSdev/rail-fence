@@ -1,4 +1,4 @@
-﻿# Rail Fence Criptografia
+# Rail Fence Criptografia
 
 Implementação do algoritmo de criptografia Rail Fence com melhorias de segurança usando PBKDF2 e permutação de trilhos.
 
